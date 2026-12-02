@@ -1,0 +1,12 @@
+# ローカル作業ファイル（公開対象外）
+*.zip
+.DS_Store
+__pycache__/
+scripts/
+sources/
+repo_docs/
+full_diff_report.md
+diff_substantive.csv
+diff_missing.csv
+validation_report.md
+DATA_SPEC.md
